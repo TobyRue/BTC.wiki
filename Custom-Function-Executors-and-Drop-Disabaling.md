@@ -143,7 +143,7 @@ Blocks of sorts, like the Trial Core (Which most of this is relevant to), the St
 
 When activated, one function from the list is selected at random and executed.
 
-Like stated most of this section applies to both the Trial and Structure Core, but all is relevant to the Container Blocks, the section named Run Chance is exclusively for the container blocks "Chest", "Trapped Chest", "Barrel", "Decorated Pot", and BTC "Fancy Pots" (all colors), and any modded blocks that extend "ChestBlockEntity" (To work the modded chest (of sorts) needs to use the "ChestBlock.FACING" property).
+Like stated most of this section applies to both the Trial and Structure Core, but all is relevant to the Container Blocks, the section named Run Chance  is exclusively for the container blocks `Chest`, `Trapped Chest`, `Barrel`, `Decorated Pot`, and BTC `Fancy Pots` (all colors), and any modded blocks that extend `ChestBlockEntity` (To work the modded chest (of sorts) needs to use the `ChestBlock.FACING` property).
 
 Functions execute from the center of the Block's and use the Block's facing direction if applicable.
 
@@ -187,6 +187,21 @@ Remove all functions:
 ```mcfunction
 data remove block <x> <y> <z> Functions
 ```
+
+---
+
+## Run Chance
+
+This is exclusive to Container Blocks.
+
+To modify the chance of a function running when opened you can modify the NBT named `ChanceToRun`. Chance to run is a float value and is exclusive for 0f-1f. The number you insert acts as a percent chance of happening, with the default being set to 1f (100%). However if you were to set the value to 0.5f there would be a 50% chance of any function running. The chance to run is checked first, then in the case of multiple functions in the list then a random one is chosen to be run in the case of the chance to run passing (RandomFloat < ChanceToRun).
+
+Changing `ChanceToRun`:
+
+```mcfunction
+data modify block <x> <y> <z> ChanceToRun <0f-1f>
+```
+
 
 ---
 
