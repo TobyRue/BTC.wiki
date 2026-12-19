@@ -2,12 +2,12 @@
 
 ## Overview
 
-BTC allows additional behavior to be configured on living entities and Trial Cores using vanilla commands and NBT data.
+BTC allows additional behavior to be configured on living entities and Trial/Structure Cores, and Containers using vanilla commands and NBT data.
 
 Available features include:
 
 - Random function execution when a living entity dies
-- Random function execution from Trial Cores
+- Random function execution from Trial/Structure Cores, and Containers (Pots, Chests, Barrels, etc.)
 - Item drop control
 - Experience drop control
 
@@ -139,7 +139,7 @@ data get entity @e[type=zombie,limit=1,sort=nearest] ExperienceDrops
 
 ## Overview
 
-Blocks of sorts, like the Trial Core (Which most of this is relevant to), the Structure Core (Which most of this is relevant to), and the Container (Chests, Pots, and Barrels)can store a list of functions.
+Blocks of sorts, like the Trial Core (Which most of this is relevant to), the Structure Core (Which most of this is relevant to), and the Container (Chests, Pots, and Barrels) can store a list of functions.
 
 When activated, one function from the list is selected at random and executed.
 
@@ -210,7 +210,7 @@ data modify block <x> <y> <z> ChanceToRun <0f-1f>
 - Functions use standard Minecraft function identifiers.
 - Function lists are saved with the entity or block.
 - Living entity functions execute when the entity dies.
-- Trial Core functions execute when the Trial Core is activated.
+- Block functions execute when the Trial Core is activated, Structure Core is placed (a second time, so nbt copying doesn't work) via a structure, and Container is broken (pots), or opened (chest, barrels, etc.).
 - Item drops and experience drops can be controlled independently.
-- Multiple functions can be assigned to the same entity or Trial Core.
+- Multiple functions can be assigned to the same entity or Block (Trial/Structure Core, and Containers).
 - Function selection is random when more than one function is present.
