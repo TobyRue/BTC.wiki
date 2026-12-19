@@ -135,15 +135,17 @@ data get entity @e[type=zombie,limit=1,sort=nearest] ExperienceDrops
 
 ---
 
-# Trial Core Functions
+# Block Stored Functions
 
 ## Overview
 
-Trial Cores can store a list of functions.
+Blocks of sorts, like the Trial Core (Which most of this is relevant to), the Structure Core (Which most of this is relevant to), and the Container (Chests, Pots, and Barrels)can store a list of functions.
 
 When activated, one function from the list is selected at random and executed.
 
-Functions execute from the center of the Trial Core and use the Trial Core's facing direction.
+Like stated most of this section applies to both the Trial and Structure Core, but all is relevant to the Container Blocks, the section named Run Chance is exclusively for the container blocks "Chest", "Trapped Chest", "Barrel", "Decorated Pot", and BTC "Fancy Pots" (all colors), and any modded blocks that extend "ChestBlockEntity" (To work the modded chest (of sorts) needs to use the "ChestBlock.FACING" property).
+
+Functions execute from the center of the Block's and use the Block's facing direction if applicable.
 
 ---
 
