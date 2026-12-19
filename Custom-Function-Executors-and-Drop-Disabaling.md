@@ -190,7 +190,7 @@ data remove block <x> <y> <z> Functions
 
 ---
 
-## Chance to Run
+## Chance to Run (Containers)
 
 This is exclusive to Container Blocks.
 
