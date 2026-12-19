@@ -349,8 +349,8 @@ Invalid JSON format supplied. Must be a valid JSON array.
 
 # Notes
 
-- Every entity receives a separate random selection.
+- Every entity receives an entirely different random selection.
 - Names are automatically made visible (`setCustomNameVisible(true)`).
 - Formatting can be applied globally per segment or individually per pool entry.
 - Supports unlimited name segments.
-- Supports nested styling overrides for highly customizable procedural name generation.
+- Supports nested styling overrides for highly customizable name generation.
